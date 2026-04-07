@@ -1,7 +1,7 @@
 Reform
 
 If you’re thinking about voting for Reform UK at the next election, it’s worth taking a step back and looking at the evidence.
- 
+
 It’s completely understandable why people feel frustrated. Living standards have been squeezed, public services are under pressure, and many voters feel that successive governments haven’t delivered meaningful improvements. When a party comes along promising to fix things quickly, that’s naturally appealing.
  
 But we’ve heard that before.
