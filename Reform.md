@@ -61,34 +61,33 @@ That matters.
 Because younger people will live with the consequences of these decisions for far longer than those who made them.
 
 The Brexit referendum itself was decided by a narrow margin—52% to 48%—on a question with long-term constitutional and economic consequences. It did not require a supermajority, and it did not distinguish between generations whose stakes in the outcome were vastly different.
- 
+
 You do not have to relitigate the past to see the point:
- 
+
 The future of this country belongs to those who will live in it the longest.
- 
+
 And increasingly, they are telling us they want a different relationship with Europe.
- 
+
 For what it’s worth, I have voted Liberal Democrat all my life, and I currently serve as a Deputy Mayor.
- 
+
 But this isn’t about party loyalty.
- 
+
 I have close friends across Conservative, Labour, and Green politics. And while I may disagree with them, I would argue that all of those parties offer at least a serious attempt at governing.
- 
+
 I also recognise and respect the work that a number of former Conservative councillors have contributed locally. That is why it is particularly disappointing to see some of them move towards Reform—a decision which I believe is misguided and unlikely to stand the test of time.
- 
+
 Even the Labour Party—which is already signalling a move toward closer integration with Europe—reflects a recognition of reality: our economic, social, and security interests are tied to our European neighbours.
- 
+
 Reform does not.
- 
+
 Its rhetoric is strong. But rhetoric is not policy. And when you look beyond the slogans, what you find is not a credible plan—but a politics that risks taking us further away from the cooperation we need.
- 
+
 If you are a committed Brexiteer, you may well dismiss all of this.
- 
+
 But it is worth asking whether that position is grounded in current reality—or in a story about Britain that no longer fits the world as it is.
- 
+
 We do need solutions to integration and cohesion in our communities. There is no question about that.
- 
+
 But division is not a solution.
- 
+
 And that is what Reform offers above all else.
- 
